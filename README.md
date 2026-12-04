@@ -382,6 +382,4 @@ __pycache__/
 
 ESP32 · Arduino C++ · Wokwi · MQTT (PubSubClient / paho-mqtt) · Python · SQLite · LangChain · Google Gemini 2.5 Flash · Pydantic
 
-## License
 
-Add your license here (e.g., MIT).
